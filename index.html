@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Даня Play Pro</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #090014, #16002e, #00152e);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #00eaff, #a855f7, #ff2bd6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .description {
+            color: #c9c9d6;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            gap: 18px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 22px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #00eaff;
+            box-shadow: 0 0 25px rgba(0, 234, 255, 0.25);
+        }
+
+        .card h2 {
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            color: #aaaabd;
+            margin-bottom: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            background: linear-gradient(90deg, #0077ff, #00c6ff);
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 198, 255, 0.5);
+        }
+
+        .rutube {
+            background: linear-gradient(90deg, #ff1744, #ff6d00);
+        }
+
+        footer {
+            margin-top: 30px;
+            color: #77778a;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="logo">🎮</div>
+
+        <h1>Даня Play Pro</h1>
+
+        <p class="description">
+            Добро пожаловать на мой игровой сайт!
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>🔵 ВКонтакте</h2>
+                <p>Моя страница ВК</p>
+
+                <a
+                    class="button"
+                    href="https://vk.ru/daniel.muravwov16"
+                    target="_blank">
+                    Открыть ВК
+                </a>
+            </div>
+
+            <div class="card">
+                <h2>🔴 RuTube</h2>
+                <p>Мой канал с видео</p>
+
+                <a
+                    class="button rutube"
+                    href="https://rutube.ru/channel/42693088/"
+                    target="_blank">
+                    Смотреть канал
+                </a>
+            </div>
+
+        </div>
+
+        <footer>
+            © 2026 Даня Play Pro
+        </footer>
+
+    </div>
+
+</body>
+</html>
